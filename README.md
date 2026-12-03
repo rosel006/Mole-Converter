@@ -1,2 +1,2 @@
-# drafter-deployment-template-v1
-Your first Drafter website!
+Tutorial video:
+https://zoom.us/clips/share/8ZgfkBJuTciX-I8ubSvfZA
